@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.5](https://github.com/MaterializeInc/ephemeral-storage-setup-image/compare/v0.6.4...v0.6.5) - 2026-12-07
+
+### Other
+
+- Update alpine Docker tag to v3.25
+- Lock file maintenance (cargo)
+- Update rust Docker tag to v1.100.1
+
 ## [0.6.4](https://github.com/MaterializeInc/ephemeral-storage-setup-image/compare/v0.6.3...v0.6.4) - 2026-11-20
 
 ### Other
