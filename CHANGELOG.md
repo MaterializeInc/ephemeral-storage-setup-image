@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.9](https://github.com/MaterializeInc/ephemeral-storage-setup-image/compare/v0.6.8...v0.6.9) - 2026-12-23
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.6.8](https://github.com/MaterializeInc/ephemeral-storage-setup-image/compare/v0.6.7...v0.6.8) - 2026-12-18
 
 ### Other
