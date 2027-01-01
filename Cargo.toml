@@ -2,7 +2,7 @@
 name = "ephemeral-storage-setup"
 version = "0.6.9"
 edition = "2024"
-rust-version = "1.100.1"
+rust-version = "1.101.0"
 resolver = "3"
 publish = false
 # Otherwise Cargo auto-includes README.md despite `include`.
